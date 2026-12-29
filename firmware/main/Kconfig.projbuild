@@ -1,0 +1,15 @@
+menu "eLink Dev"
+
+    config DEV_CAN_BITRATE
+        int "CAN bitrate at start (bit/s)"
+        default 500000
+        help
+            500000 on the OBD-II port of most cars. The SLCAN command S changes it for good.
+
+    config DEV_BLE
+        bool "Bluetooth"
+        default y
+        help
+            Sends every received frame to a paired phone or computer. USB works with or without it.
+
+endmenu
